@@ -27,10 +27,19 @@ A free, plain-English checklist for Bermuda's **Personal Information Protection 
 
 PrivCom's first annual report (April 2025 to March 2026) recorded 25 reported breaches: 10 accidental disclosures, 7 cases of misuse by an employee and 8 of misuse by a contracted third party. Most problems involved people and everyday handling, which is where small organisations can improve cheaply.
 
+## Free browser-side tools & sector pages
+
+- **Free 3-minute PIPA readiness check** (12 questions, nothing stored): https://pipa-bermuda.pages.dev/
+- **Free Privacy Notice Builder** (100% browser-side, copy as Plain Text / Markdown / HTML): https://pipa-bermuda.pages.dev/privacy-notice-builder/
+- **For Bermuda web designers, IT providers, accountants & associations**: https://pipa-bermuda.pages.dev/partners/ (see also [`PARTNERS.md`](PARTNERS.md))
+- **Sector quick checks**: [Clinics & health](https://pipa-bermuda.pages.dev/for/clinics/) · [Real estate & property](https://pipa-bermuda.pages.dev/for/real-estate/) · [Clubs & charities](https://pipa-bermuda.pages.dev/for/clubs-charities/) · [Hospitality & retail](https://pipa-bermuda.pages.dev/for/hospitality-retail/)
+
 ## Free templates in this repository
 
 - [`templates/privacy-officer-memo.md`](templates/privacy-officer-memo.md): one-page designation memo (s.5).
+- [`templates/privacy-notice-template.md`](templates/privacy-notice-template.md): plain-English website or printed privacy notice template (s.9, s.15, s.20).
 - [`templates/incident-log.md`](templates/incident-log.md): breach steps and incident log (s.14).
+- [`templates/45-day-access-request-tracker.csv`](templates/45-day-access-request-tracker.csv): CSV tracker for 45-day access and correction requests (s.17–20).
 
 Fill in the `[bracketed]` fields and delete anything that doesn't apply.
 
